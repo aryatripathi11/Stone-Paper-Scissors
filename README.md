@@ -1,4 +1,4 @@
-# 🪨📄✂️ Stone Paper Scissors
+# 🗻📄✂️ Stone Paper Scissors
 
 A simple and fun Stone Paper Scissors web game built using HTML, CSS, and JavaScript.
 
@@ -18,4 +18,4 @@ A simple and fun Stone Paper Scissors web game built using HTML, CSS, and JavaSc
 * **HTML**
 * **CSS**
 * **JavaScript**
-*
+
